@@ -1,0 +1,2 @@
+llm_eval_size,valid_questions,valid_correctly_answered,valid_incorrectly_refused,answer_rate_on_valid,hard_negative_questions,correctly_refused,hallucinated_answers,refusal_accuracy_corrected,avg_rerank_score_valid,avg_rerank_score_hard_negative,avg_seconds_per_question,rerank_refusal_threshold,llm_model
+92,42,35,7,0.8333,50,50,0,1.0,4.1396,-5.9831,7.03,-3.0,llama3.1:8b

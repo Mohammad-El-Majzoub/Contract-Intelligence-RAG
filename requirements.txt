@@ -1,0 +1,10 @@
+gradio==5.49.1
+pymupdf
+sentence-transformers
+rank-bm25
+faiss-cpu
+numpy
+pandas
+torch
+groq
+ollama

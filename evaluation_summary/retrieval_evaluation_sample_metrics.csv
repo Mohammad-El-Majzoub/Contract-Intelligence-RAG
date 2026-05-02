@@ -1,0 +1,2 @@
+sample_size,Recall@1,Recall@3,Recall@5,Recall@10,MRR
+1000,0.612,0.851,0.908,0.929,0.73445

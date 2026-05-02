@@ -1,0 +1,80 @@
+retrieval_method,file_name,contract_type,chunk_id,clause_heading,chunk_text
+BM25,contract_03234_sales_commission_agreement.txt,Sales Commission Agreement,1,1. Scope and Purpose + 2. Deliverables + 3. Obligations of the Parties + 4. Late Payment,"1. Scope and Purpose The Company engages the Sales Representative to generate sales of its products and services on a commission basis.
+
+2. Deliverables The Company shall deliver the following: Qualified leads, signed customer contracts, and weekly sales activity reports.
+
+3. Obligations of the Parties Company Obligations. Provider obligations include: timely performance of services, adherence to applicable laws, cooperation with Client personnel, providing periodic status updates, and maintaining all licenses or certifications necessary for performance. Sales Representative Obligations. Client obligations include: timely payment of fees, supplying any inputs required by the Provider, providing constructive feedback on deliverables within 3 business days, and ensuring its personnel cooperate with the Provider in good faith.
+
+4. Late Payment If the Client fails to pay any sum when due, the Provider may charge interest at 2.0% per month on the overdue amount, compounded monthly, until paid in full."
+BM25,contract_03276_sales_commission_agreement.txt,Sales Commission Agreement,1,1. Scope and Purpose + 2. Deliverables + 3. Obligations of the Parties + 4. Late Payment,"1. Scope and Purpose This Agreement establishes the commission structure and obligations of the Sales Representative in promoting and selling the Company's offerings.
+
+2. Deliverables The Company shall deliver the following: Qualified leads, signed customer contracts, and weekly sales activity reports.
+
+3. Obligations of the Parties Company Obligations. Provider obligations include: timely performance of services, adherence to applicable laws, cooperation with Client personnel, providing periodic status updates, and maintaining all licenses or certifications necessary for performance. Sales Representative Obligations. The Client shall reasonably support the Provider, including by (i) providing accurate information; (ii) granting access to systems where necessary; (iii) responding to queries within 10 business days; and (iv) ensuring timely review and acceptance of deliverables.
+
+4. Late Payment Late payments shall incur a service charge of 1.25% per month on the outstanding balance, in addition to any reasonable collection costs incurred by the unpaid party."
+BM25,contract_04175_equipment_rental_agreement.txt,Equipment Rental Agreement,2,4. Late Payment + 5. Payment Terms + 6. Termination,"4. Late Payment If the Client fails to pay any sum when due, the Provider may charge interest at 2.0% per month on the overdue amount, compounded monthly, until paid in full.
+
+5. Payment Terms The total contract value is €8,990,000, payable in Euros. Payment shall follow a quarterly schedule, with each payment becoming due upon completion of the corresponding milestone. Disputed amounts shall be communicated in writing within 5 days of invoice receipt.
+
+6. Termination Either party may terminate this Agreement for convenience upon 15 days' prior written notice to the other party. Either party may also terminate this Agreement immediately upon written notice if the other party commits a material breach which is not cured within 15 days of written notice describing the breach."
+BM25,contract_07395_event_services_agreement.txt,Event Services Agreement,4,10. Late Payment + 11. Termination + 12. Payment Terms,"10. Late Payment If the Client fails to pay any sum when due, the Provider may charge interest at 2.0% per month on the overdue amount, compounded monthly, until paid in full.
+
+11. Termination Either party may terminate this Agreement for convenience upon 15 days' prior written notice to the other party. Either party may also terminate this Agreement immediately upon written notice if the other party commits a material breach which is not cured within 15 days of written notice describing the breach.
+
+12. Payment Terms The total contract value is £789,000, payable in Pounds Sterling. Payment shall follow a quarterly schedule, with each payment becoming due upon completion of the corresponding milestone. Disputed amounts shall be communicated in writing within 10 days of invoice receipt."
+BM25,contract_06921_content_creation_agreement.txt,Content Creation Agreement,3,7. Warranties + 8. Payment Terms + 9. Late Payment,"7. Warranties The Provider warrants that all work performed under this Agreement will be carried out with reasonable skill and care. If the Client identifies a defect within 90 days of delivery, the Provider shall, at its option, re-perform the affected services or refund the relevant fees.
+
+8. Payment Terms The total contract value is A$95,500,000, payable in Australian Dollars. Payment shall follow a milestone-based schedule, with each payment becoming due upon completion of the corresponding milestone. Disputed amounts shall be communicated in writing within 5 days of invoice receipt.
+
+9. Late Payment If the Client fails to pay any sum when due, the Provider may charge interest at 1.0% per month on the overdue amount, compounded monthly, until paid in full."
+Semantic,contract_00018_service_agreement.txt,Service Agreement,5,14. Notices + 15. Assignment + 16. Late Payment,"14. Notices All formal communications between the parties under this Agreement must be sent in writing via courier or email to the addresses specified in the preamble. A notice is effective 2 days after dispatch.
+
+15. Assignment Neither party may assign or transfer this Agreement, in whole or in part, without the prior written consent of the other party, which shall not be unreasonably withheld. Notwithstanding the foregoing, either party may assign this Agreement to an affiliate or to a successor in connection with a merger, acquisition, or sale of substantially all of its assets.
+
+16. Late Payment Overdue invoices shall bear a late fee equal to 1.25% per month of the unpaid amount. The Provider reserves the right to suspend services after 14 days of non-payment."
+Semantic,contract_08986_research_collaboration_agreement.txt,Research Collaboration Agreement,3,7. Payment Terms + 8. Limitation of Liability + 9. Late Payment,"7. Payment Terms Fees payable under this Agreement amount to C$19,300,000. The Client shall remit payment to the Provider's designated bank account within 30 days of each invoice. Any bank charges incurred by the remitting party shall be borne by that party.
+
+8. Limitation of Liability Liability arising out of or in connection with this Agreement shall be limited to direct damages only and shall not exceed the total amount paid by the Client to the Provider in the twelve (12) months preceding the claim, except in cases of fraud, gross negligence, or willful misconduct.
+
+9. Late Payment Late payments shall incur a service charge of 1.0% per month on the outstanding balance, in addition to any reasonable collection costs incurred by the unpaid party."
+Semantic,contract_04310_purchase_agreement.txt,Purchase Agreement,4,10. Termination + 11. Payment Terms + 12. Late Payment,"10. Termination Either party may terminate this Agreement for convenience upon 60 days' prior written notice to the other party. Either party may also terminate this Agreement immediately upon written notice if the other party commits a material breach which is not cured within 30 days of written notice describing the breach.
+
+11. Payment Terms Fees payable under this Agreement amount to A$8,810,000. The Client shall remit payment to the Provider's designated bank account within 45 days of each invoice. Any bank charges incurred by the remitting party shall be borne by that party.
+
+12. Late Payment Late payments shall incur a service charge of 1.5% per month on the outstanding balance, in addition to any reasonable collection costs incurred by the unpaid party."
+Semantic,contract_00001_service_agreement.txt,Service Agreement,5,13. Termination + 14. Payment Terms + 15. Late Payment,"13. Termination Either party may terminate this Agreement for convenience upon 15 days' prior written notice to the other party. Either party may also terminate this Agreement immediately upon written notice if the other party commits a material breach which is not cured within 30 days of written notice describing the breach.
+
+14. Payment Terms Fees payable under this Agreement amount to C$9,040,000. The Client shall remit payment to the Provider's designated bank account within 60 days of each invoice. Any bank charges incurred by the remitting party shall be borne by that party.
+
+15. Late Payment Late payments shall incur a service charge of 1.75% per month on the outstanding balance, in addition to any reasonable collection costs incurred by the unpaid party."
+Semantic,contract_06150_statement_of_work_agreement.txt,Statement of Work Agreement,4,10. Payment Terms + 11. Assignment + 12. Late Payment,"10. Payment Terms The Customer shall pay a fixed sum of A$26,700 for the engagement, divided into milestone-based payments. Each payment becomes due 15 days after the corresponding invoice date.
+
+11. Assignment Neither party may assign or transfer this Agreement, in whole or in part, without the prior written consent of the other party, which shall not be unreasonably withheld. Notwithstanding the foregoing, either party may assign this Agreement to an affiliate or to a successor in connection with a merger, acquisition, or sale of substantially all of its assets.
+
+12. Late Payment Failure to pay any invoice by its due date shall result in a late payment penalty of 1.5% per month of the unpaid balance and may, at the Provider's discretion, lead to suspension of further services."
+Hybrid,contract_04310_purchase_agreement.txt,Purchase Agreement,4,10. Termination + 11. Payment Terms + 12. Late Payment,"10. Termination Either party may terminate this Agreement for convenience upon 60 days' prior written notice to the other party. Either party may also terminate this Agreement immediately upon written notice if the other party commits a material breach which is not cured within 30 days of written notice describing the breach.
+
+11. Payment Terms Fees payable under this Agreement amount to A$8,810,000. The Client shall remit payment to the Provider's designated bank account within 45 days of each invoice. Any bank charges incurred by the remitting party shall be borne by that party.
+
+12. Late Payment Late payments shall incur a service charge of 1.5% per month on the outstanding balance, in addition to any reasonable collection costs incurred by the unpaid party."
+Hybrid,contract_00001_service_agreement.txt,Service Agreement,5,13. Termination + 14. Payment Terms + 15. Late Payment,"13. Termination Either party may terminate this Agreement for convenience upon 15 days' prior written notice to the other party. Either party may also terminate this Agreement immediately upon written notice if the other party commits a material breach which is not cured within 30 days of written notice describing the breach.
+
+14. Payment Terms Fees payable under this Agreement amount to C$9,040,000. The Client shall remit payment to the Provider's designated bank account within 60 days of each invoice. Any bank charges incurred by the remitting party shall be borne by that party.
+
+15. Late Payment Late payments shall incur a service charge of 1.75% per month on the outstanding balance, in addition to any reasonable collection costs incurred by the unpaid party."
+Hybrid,contract_06147_statement_of_work_agreement.txt,Statement of Work Agreement,4,10. Warranties + 11. Termination + 12. Late Payment,"10. Warranties Each party represents and warrants that it has full right, power, and authority to enter into this Agreement and to perform its obligations hereunder. Except as expressly set forth herein, neither party makes any other warranties, express or implied.
+
+11. Termination Either party may terminate this Agreement for convenience upon 60 days' prior written notice to the other party. Either party may also terminate this Agreement immediately upon written notice if the other party commits a material breach which is not cured within 15 days of written notice describing the breach.
+
+12. Late Payment Late payments shall incur a service charge of 2.5% per month on the outstanding balance, in addition to any reasonable collection costs incurred by the unpaid party."
+Hybrid,contract_09956_business_cooperation_agreement.txt,Business Cooperation Agreement,3,8. Intellectual Property + 9. Termination + 10. Late Payment,"8. Intellectual Property All intellectual property rights in the work product created under this Agreement shall remain with the Provider. The Client receives a perpetual, royalty-free license to use such work product solely for its internal business operations.
+
+9. Termination Either party may terminate this Agreement for convenience upon 60 days' prior written notice to the other party. Either party may also terminate this Agreement immediately upon written notice if the other party commits a material breach which is not cured within 30 days of written notice describing the breach.
+
+10. Late Payment Late payments shall incur a service charge of 1.25% per month on the outstanding balance, in addition to any reasonable collection costs incurred by the unpaid party."
+Hybrid,contract_01730_maintenance_agreement.txt,Maintenance Agreement,3,7. Termination + 8. Confidentiality + 9. Late Payment,"7. Termination Either party may terminate this Agreement for convenience upon 15 days' prior written notice to the other party. Either party may also terminate this Agreement immediately upon written notice if the other party commits a material breach which is not cured within 10 days of written notice describing the breach.
+
+8. Confidentiality The parties acknowledge that they may receive Confidential Information from one another. Such information shall be used solely for the purpose of performing under this Agreement and shall not be disclosed to any third party for 3 year(s) following the termination or expiration of this Agreement.
+
+9. Late Payment Late payments shall incur a service charge of 2.0% per month on the outstanding balance, in addition to any reasonable collection costs incurred by the unpaid party."
